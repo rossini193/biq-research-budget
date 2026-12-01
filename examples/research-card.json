@@ -1,0 +1,52 @@
+{
+  "kind": "biq-research-card",
+  "version": 1,
+  "asset": "BTC",
+  "chain": "solana-network",
+  "horizonHours": 48,
+  "budgetAtomic": "10000",
+  "quotes": [
+    {
+      "resourceId": "brief",
+      "priceAtomic": "10000",
+      "signable": true
+    },
+    {
+      "resourceId": "event-risk",
+      "priceAtomic": "50000",
+      "signable": false
+    },
+    {
+      "resourceId": "chain-activity",
+      "priceAtomic": "30000",
+      "signable": false
+    }
+  ],
+  "decision": "NEEDS_MORE_BUDGET",
+  "spentAtomic": "10000",
+  "remainingAtomic": "0",
+  "observedFacts": [
+    "BTC price 82655 (BIQ Price), 24h 0.21%, 7d -4.1%, 30d -8.7%, market-cap rank 1",
+    "Scheduled event within 48h: Producer Price Index (PPI) (2026-10-10 08:30 ET, Macro, importance 3)",
+    "Risk flag: 1 high-importance event in the next 48h: Producer Price Index (PPI) (2026-10-10 08:30 ET)"
+  ],
+  "needsVerification": [
+    {
+      "question": "Is on-chain activity on solana-network confirming or contradicting the price picture?",
+      "resourceId": "chain-activity",
+      "priceAtomic": "30000",
+      "reason": "the brief contains prices and events only; it has no network activity metrics"
+    }
+  ],
+  "receipt": {
+    "requestId": "example-card-0001",
+    "txSignature": "mock7290c266xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "responseHash": "6d0ef3ef17a924cb3235eabfb143f917c9fae911ba54f04afb1073b01deb0f6b",
+    "amountAtomic": "10000"
+  },
+  "dataTimestamp": "2026-10-10T07:10:24.000Z",
+  "notes": [
+    "Deeper tiers are quoted, never auto-purchased; buying one needs a budget that covers it and an explicit operator decision.",
+    "Facts above are the vendor's figures as returned; this card makes no trading recommendation."
+  ]
+}
