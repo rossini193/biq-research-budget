@@ -1,0 +1,31 @@
+{
+  "name": "biq-research-budget",
+  "version": "0.1.0",
+  "private": true,
+  "description": "BIQ Research Budget — a Solana Agent Kit plugin that buys Blockchain IQ market data through x402 under a hard, verifiable budget.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "demo": "npm run build && node dist/scripts/demo.js",
+    "quote": "npm run build && node dist/scripts/quote.js",
+    "paid-call": "npm run build && node dist/scripts/paid-call.js"
+  },
+  "dependencies": {
+    "@solana-program/token": "0.18.0",
+    "@solana/kit": "8.6.0",
+    "@solana/web3.js": "1.99.0",
+    "@x402/core": "2.32.0",
+    "@x402/svm": "2.32.0",
+    "solana-agent-kit": "2.0.10",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "typescript": "5.9.3"
+  }
+}
